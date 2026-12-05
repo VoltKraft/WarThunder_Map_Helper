@@ -8,6 +8,13 @@ Both specifications were checked on their official websites for this update.
 
 ## [Unreleased]
 
+## [0.4.2] - 2026-12-05
+
+### Changed
+
+- Update the xUnit Visual Studio test adapter to 4.0.2 in the core and
+  telemetry test project.
+
 ## [0.4.1] - 2026-11-14
 
 ### Security
@@ -175,7 +182,8 @@ automation; it does not claim an earlier GitHub release or tag exists.
 - Logic, integration, and Avalonia interaction tests, with recorded API
   fixtures and documented live-game validation limits.
 
-[Unreleased]: https://github.com/VoltKraft/WarThunder_Map_Helper/compare/v0.4.1...HEAD
+[Unreleased]: https://github.com/VoltKraft/WarThunder_Map_Helper/compare/v0.4.2...HEAD
+[0.4.2]: https://github.com/VoltKraft/WarThunder_Map_Helper/compare/v0.4.1...v0.4.2
 [0.4.1]: https://github.com/VoltKraft/WarThunder_Map_Helper/compare/v0.4.0...v0.4.1
 [0.4.0]: https://github.com/VoltKraft/WarThunder_Map_Helper/compare/v0.3.2...v0.4.0
 [0.3.2]: https://github.com/VoltKraft/WarThunder_Map_Helper/compare/v0.3.1...v0.3.2
